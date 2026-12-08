@@ -1,0 +1,5 @@
+*.db
+*.png
+*.log
+__pycache__/
+*.pyc
